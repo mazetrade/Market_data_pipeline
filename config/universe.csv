@@ -1,0 +1,69 @@
+ticker,name,asset_class,region,currency
+^FCHI,CAC 40,index,France,EUR
+^STOXX50E,Euro Stoxx 50,index,Europe,EUR
+^GDAXI,DAX,index,Europe,EUR
+^FTSE,FTSE 100,index,Europe,GBP
+^GSPC,S&P 500,index,US,USD
+^IXIC,Nasdaq Composite,index,US,USD
+^N225,Nikkei 225,index,Japan,JPY
+^VIX,VIX volatility index,index,US,USD
+MC.PA,LVMH,equity,France,EUR
+TTE.PA,TotalEnergies,equity,France,EUR
+SAN.PA,Sanofi,equity,France,EUR
+AIR.PA,Airbus,equity,France,EUR
+OR.PA,L'Oreal,equity,France,EUR
+BNP.PA,BNP Paribas,equity,France,EUR
+SU.PA,Schneider Electric,equity,France,EUR
+AI.PA,Air Liquide,equity,France,EUR
+RMS.PA,Hermes,equity,France,EUR
+GLE.PA,Societe Generale,equity,France,EUR
+CS.PA,AXA,equity,France,EUR
+SAF.PA,Safran,equity,France,EUR
+SAP.DE,SAP,equity,Europe,EUR
+SIE.DE,Siemens,equity,Europe,EUR
+ALV.DE,Allianz,equity,Europe,EUR
+ASML.AS,ASML,equity,Europe,EUR
+SAN.MC,Banco Santander,equity,Europe,EUR
+NESN.SW,Nestle,equity,Europe,CHF
+NOVN.SW,Novartis,equity,Europe,CHF
+NOVO-B.CO,Novo Nordisk,equity,Europe,DKK
+SHEL.L,Shell,equity,Europe,GBp
+AZN.L,AstraZeneca,equity,Europe,GBp
+AAPL,Apple,equity,US,USD
+MSFT,Microsoft,equity,US,USD
+NVDA,NVIDIA,equity,US,USD
+AMZN,Amazon,equity,US,USD
+JPM,JPMorgan Chase,equity,US,USD
+XOM,Exxon Mobil,equity,US,USD
+SPY,SPDR S&P 500 ETF,etf,US,USD
+QQQ,Invesco QQQ (Nasdaq 100),etf,US,USD
+VGK,Vanguard FTSE Europe ETF,etf,Europe,USD
+FEZ,SPDR Euro Stoxx 50 ETF,etf,Europe,USD
+EEM,iShares MSCI Emerging Markets ETF,etf,Global,USD
+GLD,SPDR Gold Shares,etf,Global,USD
+VNQ,Vanguard Real Estate ETF,etf,US,USD
+^IRX,US Treasury 13-week yield,yield,US,USD
+^FVX,US Treasury 5-year yield,yield,US,USD
+^TNX,US Treasury 10-year yield,yield,US,USD
+^TYX,US Treasury 30-year yield,yield,US,USD
+SHY,iShares 1-3 Year Treasury Bond ETF,bond_etf,US,USD
+IEF,iShares 7-10 Year Treasury Bond ETF,bond_etf,US,USD
+TLT,iShares 20+ Year Treasury Bond ETF,bond_etf,US,USD
+LQD,iShares Investment Grade Corporate Bond ETF,bond_etf,US,USD
+HYG,iShares High Yield Corporate Bond ETF,bond_etf,US,USD
+EURUSD=X,EUR/USD,fx,Global,USD
+EURGBP=X,EUR/GBP,fx,Global,GBP
+EURCHF=X,EUR/CHF,fx,Global,CHF
+EURJPY=X,EUR/JPY,fx,Global,JPY
+GBPUSD=X,GBP/USD,fx,Global,USD
+USDJPY=X,USD/JPY,fx,Global,JPY
+GC=F,Gold futures,commodity,Global,USD
+SI=F,Silver futures,commodity,Global,USD
+CL=F,WTI crude oil futures,commodity,Global,USD
+BZ=F,Brent crude oil futures,commodity,Global,USD
+NG=F,Natural gas futures (Henry Hub),commodity,Global,USD
+HG=F,Copper futures,commodity,Global,USD
+ZW=F,Wheat futures,commodity,Global,USX
+BTC-USD,Bitcoin,crypto,Global,USD
+ETH-USD,Ethereum,crypto,Global,USD
+SOL-USD,Solana,crypto,Global,USD

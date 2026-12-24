@@ -1,0 +1,7 @@
+# Direct dependencies: the libraries our code imports
+pandas
+numpy
+yfinance
+pyarrow
+streamlit
+pytest

@@ -1,0 +1,28 @@
+# --- Python -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# --- Virtual environments (rebuilt with: pip install -r requirements.txt) -
+.venv/
+venv/
+env/
+
+# --- Data and reports: downloaded and rebuilt by the pipeline ------------
+data/
+reports/
+*.parquet
+*.db
+*.tmp
+
+# --- Logs and secrets -----------------------------------------------------
+logs/
+*.log
+.env
+.streamlit/secrets.toml
+
+# --- Editors and operating system ----------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
